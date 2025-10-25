@@ -5,4 +5,4 @@ The socks appearance on the screen is animated as they gently fall to the ground
 In the next stage, users can drag and drop the socks into their corresponding colored baskets, then the program checks for matches based on color, providing feedback: 
 correctly paired socks fade away, while incorrectly placed socks remain visible.
 By the end of the successful interaction, all socks have been correctly sorted, leaving the screen clear. 
-Through our project, we aimed to design an engaging, intuitive activity that demonstrates interaction with digital objects and real-time visual feedback.
+
